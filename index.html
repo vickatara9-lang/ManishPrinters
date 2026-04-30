@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manish Khatri Printer - Premium Printer Parts</title>
+<meta name="description" content="Premium Printer Parts | Free Shipping | Best Prices | WhatsApp Orders">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* TOP BAR */
+.topbar {
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+    color: #fff;
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 1000;
+}
+
+.topbar::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+}
+
+/* HEADER */
+header {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    color: #2c3e50;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.search {
+    width: 400px;
+    max-width: 90vw;
+    padding: 15px 20px;
+    border: 2px solid #e1e8ed;
+    border-radius: 50px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: rgba(255,255,255,0.9);
+}
+
+.search:focus {
+    outline: none;
+    border-color: #4ecdc4;
+    box-shadow: 0 0 0 4px rgba(78,205,196,0.1);
+    transform: scale(1.02);
+}
+
+.cart-icon {
+    font-size: 24px;
+    padding: 12px 20px;
+    background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.cart-icon:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 10px 30px rgba(255,107,107,0.4);
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #ff4757;
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 25px 40px;
+    font-weight: 500;
+    font-size: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    animation: shine 3s infinite;
+}
+
+@keyframes shine {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* OWNER SECTION */
+.owner {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    text-align: center;
+    padding: 40px 20px;
+    margin: 40px 20px;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.owner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+}
+
+.owner img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+    transition: all 0.4s ease;
+}
+
+.owner img:hover {
+    transform: scale(1.05) rotate(5deg);
+}
+
+.owner h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.owner p {
+    font-size: 18px;
+    color: #7f8c8d;
+    font-weight: 500;
+}
+
+/* CATEGORIES */
+.cat {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    padding: 30px;
+    text-align: center;
+    margin: 0 20px;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+}
+
+.cat h3 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.cat button {
+    margin: 8px;
+    padding: 12px 24px;
+    border: 2px solid #e1e8ed;
+    border-radius: 50px;
+    cursor: pointer;
+    background: transparent;
+    font-weight: 500;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    color: #2c3e50;
+    position: relative;
+    overflow: hidden;
+}
+
+.cat button:hover,
+.cat button.active {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: white;
+    border-color: transparent;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(78,205,196,0.4);
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-radius: 25px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(255,255,255,0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.card:hover::before {
+    transform: scaleX(1);
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    transition: all 0.4s ease;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.price {
+    color: #e74c3c;
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.btn-primary {
+    background: linear-gradient(45deg, #25D366, #128C7E);
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    width: 100%;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(37,211,102,0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(-1px);
+}
+
+/* CART */
+.cart {
+    position: fixed;
+    top: 120px;
+    right: 30px;
+    background: rgba(255,255,255,0.98);
+    backdrop-filter: blur(30px);
+    padding: 25px;
+    width: 360px;
+    max-width: 90vw;
+    max-height: 70vh;
+    overflow-y: auto;
+    border-radius: 25px;
+    box-shadow: 0 25px 80px rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.3);
+    z-index: 1000;
+}
+
+.cart h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.cart-item img {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info div {
+    font-weight: 500;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.cart-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.cart-controls button {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-plus { background: #4ecdc4; color: white; }
+.btn-minus { background: #ff6b6b; color: white; }
+.btn-remove { background: #e74c3c; color: white; }
+
+.cart-controls button:hover {
+    transform: scale(1.1);
+}
+
+.total {
+    margin: 20px 0;
+    padding: 20px;
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: white;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(45deg, #25D366, #128C7E);
+    color: #fff;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    font-size: 28px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 40px rgba(37,211,102,0.4);
+    transition: all 0.3s ease;
+    z-index: 1001;
+    animation: pulse 2s infinite;
+}
+
+.whatsapp:hover {
+    transform: scale(1.1) translateY(-5px);
+    box-shadow: 0 15px 50px rgba(37,211,102,0.6);
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 10px 40px rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 0 30px rgba(37,211,102,0.8); }
+    100% { box-shadow: 0 10px 40px rgba(37,211,102,0.4); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header { padding: 15px 20px; }
+    .search { width: 100%; margin: 0 10px; }
+    .products { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px 10px; }
+    .cart { right: 15px; width: calc(100vw - 30px); top: 100px; }
+    .whatsapp { bottom: 20px; right: 20px; width: 60px; height: 60px; font-size: 24px; }
+}
+
+@media (max-width: 480px) {
+    .products { grid-template-columns: 1fr; }
+    .cat button { padding: 10px 16px; font-size: 14px; }
+}
+</style>
+</head>
+
+<body>
+<div class="topbar">
+    <i class="fas fa-phone"></i> 9251324995 | <i class="fab fa-whatsapp"></i> WhatsApp Order
+</div>
+
+<header>
+    <div class="logo">ManishKhatri Printer</div>
+    <input id="search" class="search" onkeyup="search()" placeholder="🔍 Search printer parts...">
+    <div class="cart-icon" onclick="toggleCart()">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="count" class="cart-count">0</span>
+    </div>
+</header>
+
+<div class="banner">
+    🚚 Free Shipping All India | 💬 Instant WhatsApp Order | 🔥 Best Price Guarantee | ⚡ Same Day Dispatch
+</div>
+
+<div class="owner">
+    <img src="https://i.imgur.com/2DhmtJ4.jpg" alt="Manish Khatri">
+    <h3>Manish Khatri</h3>
+    <p><i class="fas fa-check-circle"></i> 10+ Years Trusted Printer Parts Seller</p>
+</div>
+
+<div class="cat">
+    <h3><i class="fas fa-tags"></i> Shop by Category</h3>
+    <button onclick="filterCat('all')" class="active"><i class="fas fa-th"></i> All Products</button>
+    <button onclick="filterCat('Pickup')"><i class="fas fa-plug"></i> Pickup Rollers</button>
+    <button onclick="filterCat('Gear')"><i class="fas fa-cog"></i> Gears</button>
+    <button onclick="filterCat('Fuser')"><i class="fas fa-fire"></i> Fuser Units</button>
+    <button onclick="filterCat('Drum')"><i class="fas fa-drum"></i> Drum Units</button>
+</div>
+
+<div class="products" id="products"></div>
+
+<!-- CART SIDEBAR -->
+<div class="cart" id="cartSidebar" style="display: none;">
+    <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+    <div id="cartItems">Your cart is empty</div>
+    <div id="total"></div>
+    <button class="btn-primary" onclick="checkout()">
+        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+    </button>
+</div>
+
+<a href="https://wa.me/919251324995" class="whatsapp" target="_blank" title="WhatsApp Order">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+let CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTktESP1Y_OsKqFlDBYXW9CGM5tXmT4g9OLADotA0QIHZ_AI_SYovqaHARSEzjoEGrdfuvFZ_yON6Sq/pub?output=csv";
+let cart = [];
+let cartVisible = false;
+
+// Toggle Cart
+function toggleCart() {
+    cartVisible = !cartVisible;
+    document.getElementById('cartSidebar').style.display = cartVisible ? 'block' : 'none';
+    if (cartVisible) update();
+}
+
+// LOAD PRODUCTS
+async function load() {
+    try {
+        let res = await fetch(CSV_URL);
+        let data = await res.text();
+        let rows = data.replace(/\r/g, "").split("\n");
+        let html = "";
+
+        rows.slice(1).forEach(r => {
+            if (!r.trim()) return;
+            let cols = r.split(",");
+            let name = (cols[0] || "").trim();
+            let price = (cols[1] || "").trim();
+            let img = (cols[2] || "").trim();
+            let cat = (cols[3] || "").trim();
+            let status = (cols[4] || "").trim().toLowerCase();
+
+            if (status !== "yes") return;
+
+            html += `
+            <div class="card" data-cat="${cat}">
+                <img src="${img}" alt="${name}" loading="lazy">
+                <h3>${name}</h3>
+                <div class="price">₹${parseInt(price).toLocaleString('en-IN')}</div>
+                <button class="btn-primary" onclick="add('${name}',${price},'${img}')">
+                    <i class="fas fa-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+            `;
+        });
+
+        document.getElementById("products").innerHTML = html;
+    } catch (error) {
+        console.error('Error loading products:', error);
+        document.getElementById("products").innerHTML = '<div style="text-align:center;padding:50px;color:#7f8c8d;"><i class="fas fa-exclamation-triangle"></i><br>Unable to load products. Please refresh.</div>';
+    }
+}
+
+// SEARCH
+function search() {
+    let val = document.getElementById("search").value.toLowerCase();
+    document.querySelectorAll(".card").forEach(c => {
+        c.style.display = c.innerText.toLowerCase().includes(val) ? "block" : "none";
+    });
+}
+
+// CATEGORY FILTER
+function filterCat(cat) {
+    // Update active button
+    document.querySelectorAll('.cat button').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+    
+    document.querySelectorAll('.card').forEach(c => {
+        if (cat == 'all') {
+            c.style.display = 'block';
+        } else {
+            c.style.display = c.getAttribute('data-cat') == cat ? 'block' : 'none';
+        }
+    });
+}
+
+// CART FUNCTIONS
+function add(name, price, img) {
+    price = parseInt(price);
+    let f = cart.find(i => i.name == name);
+    if (f) {
+        f.qty++;
+    } else {
+        cart.push({ name, price, qty: 1, img });
+    }
+    update();
+}
+
+function update() {
+    document.getElementById("count").innerText = cart.reduce((s, i) => s + i.qty, 0);
+    if (cartVisible) render();
+}
+
+function render() {
+    let html = "", total = 0;
+    cart.forEach((i, idx) => {
+        total += i.price * i.qty;
+        html += `
+        <div class="cart-item">
+            <img src="${i.img}" alt="${i.name}">
+            <div class="cart-item-info">
+                <div>${i.name}</div>
+                <div>₹${i.price.toLocaleString('en-IN')} x ${i.qty}</div>
+            </div>
+            <div class="cart-controls">
+                <button class="btn-plus" onclick="chg(${idx},1)">+</button>
+                <button class="btn-minus" onclick="chg(${idx},-1)">-</button>
+                <button class="btn-remove" onclick="removeItem(${idx})">✕</button>
+            </div>
+        </div>`;
+    });
+
+    document.getElementById("cartItems").innerHTML = html || '<div style="text-align:center;padding:30px;color:#7f8c8d;"><i class="fas fa-shopping-cart"></i><br>Your cart is empty</div>';
+    document.getElementById("total").innerHTML = `<div class="total">Total: ₹${total.toLocaleString('en-IN')}</div>`;
+}
+
+function chg(i, v) {
+    cart[i].qty += v;
+    if (cart[i].qty <= 0) cart.splice(i, 1);
+    update();
+}
+
+function removeItem(i) {
+    cart.splice(i, 1);
+    update();
+}
+
+// WHATSAPP CHECKOUT
+function checkout() {
+    if (cart.length == 0) {
+        alert("Your cart is empty!");
+        return;
+    }
+
+    let msg = "🛒 *NEW ORDER FROM WEBSITE* 🛒\n\n";
+    let total = 0;
+
+    cart.forEach((i, index) => {
+        let itemTotal = i.price * i.qty;
+        msg += `${index + 1}. ${i.name}\nQty: ${i.qty} | ₹${itemTotal.toLocaleString('en-IN')}\nImage: ${i.img}\n\n`;
+        total += itemTotal;
+    });
+
+    msg += `💰 *GRAND TOTAL: ₹${total.toLocaleString('en-IN')}*`;
+    msg += `\n\n📱 Order via WhatsApp Website`;
+
+    window.open("https://wa.me/919251324995?text=" + encodeURIComponent(msg), '_blank');
+}
+
+// Initialize
+load();
+document.getElementById("count").innerText = "0";
+</script>
+</body>
+</html>
